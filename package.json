@@ -1,6 +1,6 @@
 {
   "name": "login.dfe.validation",
-  "version": "2.1.11-prerelease",
+  "version": "2.1.12-prerelease",
   "description": "",
   "main": "src/index.js",
   "scripts": {
