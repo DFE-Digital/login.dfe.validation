@@ -13,7 +13,7 @@ const hasAllowedLocalPartSuffix = (localPart, prefix) => {
 const doesEmailMeetPolicy = (email) => emailValidator.validate(email);
 
 const isBlacklistedEmail = (email) => {
-  if (typeof email !== "string" || email.length > 254) {
+  if (typeof email !== "string") {
     return false;
   }
 
