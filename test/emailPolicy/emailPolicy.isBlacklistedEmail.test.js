@@ -23,6 +23,7 @@ describe("When checking if an email address is blacklisted", () => {
     "ReAl.NaMe@GoOdDoMaIn.CoM",
     "REAL.NAME@GOODDOMAIN.COM",
     "joe.whitehead@gooddomain.com",
+    "bad.name@hotmaIlXcom",
   ])('should return false when email "%s" is not blacklisted.', (email) => {
     const domainResult = emailPolicy.isBlacklistedEmail(email);
 
